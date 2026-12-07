@@ -6,7 +6,7 @@
 
 
 body {
-    color: #2d2d2d;
+    color: #5d5d5d;
 }
 
 .ligne {
@@ -193,8 +193,7 @@ nav a:hover {
         transition: 0.4s;
     }
 
-    .card1:hover, .card2:hover, .card3:hover,
-    .card4:hover, .card5:hover, .card6:hover {
+    .card1:hover, .card2:hover, .card3:hover, .card4:hover, .card5:hover, .card6:hover {
         transform: translateY(-10px);
         box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
     }
@@ -258,10 +257,6 @@ nav a:hover {
         font-size: 50px;
     }
 
-    .ligne-blanche {
-        background: white;
-    }
-
     .intro {
         text-align: center;
         margin-bottom: 40px;
@@ -275,13 +270,12 @@ nav a:hover {
         gap: 25px;
     }
 
-    .form-row {
+    .form-name-email {
         display: flex;
         gap: 20px;
     }
 
     .form-group {
-        flex: 1;
         display: flex;
         flex-direction: column;
         gap: 10px;
@@ -299,7 +293,6 @@ nav a:hover {
         background-color: rgba(255, 255, 255, 0.15);
         color: white;
         font-size: 15px;
-        font-family: inherit;
     }
 
     input::placeholder, textarea::placeholder {
@@ -319,9 +312,7 @@ nav a:hover {
         border: none;
         border-radius: 50px;
         font-size: 1rem;
-        font-weight: 600;
         cursor: pointer;
-        letter-spacing: 0.5px;
         transition: 0.4s;
     }
 
@@ -331,7 +322,7 @@ nav a:hover {
     }
 }
 
-/* ================= FOOTER ================= */
+
 footer {
     background-color: #1f1a4d;
     color: rgba(255, 255, 255, 0.7);
@@ -352,80 +343,3 @@ footer {
     }
 }
 
-/* ================= RESPONSIVE (tablette / mobile) ================= */
-@media (max-width: 900px) {
-
-    header {
-        padding: 1rem 1.5rem;
-    }
-
-    .burger {
-        display: block;
-    }
-
-    /* le menu est caché et s'ouvre en dessous du header */
-    nav {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background-color: white;
-        flex-direction: column;
-        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-    }
-
-    /* classe ajoutée par le JavaScript quand on clique sur le burger */
-    nav.ouvert {
-        display: flex;
-    }
-
-    nav a {
-        text-align: center;
-        border-top: 1px solid #eee;
-    }
-
-    .hero h2 {
-        font-size: 40px;
-    }
-
-    .hero p {
-        font-size: 16px;
-    }
-
-    .about, .portfolio {
-        padding: 60px 1.5rem;
-    }
-
-    .about .about-contenu {
-        flex-direction: column;   /* image au-dessus du texte */
-    }
-
-    .about img {
-        width: 100%;
-        height: 300px;
-    }
-
-    .about .text h3 {
-        font-size: 26px;
-    }
-
-    .h2-about, .featured, .form-work .work {
-        font-size: 36px;
-    }
-
-    .form-work .form-row {
-        flex-direction: column;   /* Name et Email l'un sous l'autre */
-    }
-
-    footer {
-        flex-direction: column;
-        gap: 15px;
-        padding: 30px 1.5rem;
-        text-align: center;
-    }
-
-    footer .liens a {
-        margin: 0 8px;
-    }
-}
