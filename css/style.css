@@ -300,8 +300,7 @@ nav a:hover {
     }
 
     input:focus, textarea:focus {
-        outline: none;
-        border-color: white;
+        border-color: blueviolet;
         background-color: rgba(255, 255, 255, 0.25);
     }
 
